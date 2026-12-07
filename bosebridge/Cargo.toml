@@ -24,7 +24,7 @@ winreg = "0.56"
 tray-icon = "0.26.0"
 tao = "0.37.0"
 global-hotkey = "0.11.0"
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Devices_Bluetooth",
     "Devices_Enumeration",
     "Media_Devices",
